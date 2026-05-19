@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#7B2FBE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#07070e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="80%" cy="70%" r="40%">
+      <stop offset="0%" stop-color="#9D4EDD" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#07070e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="60%" cy="20%" r="30%">
+      <stop offset="0%" stop-color="#C77DFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#07070e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="#07070e"/>
+  <rect width="1440" height="900" fill="url(#g1)"/>
+  <rect width="1440" height="900" fill="url(#g2)"/>
+  <rect width="1440" height="900" fill="url(#g3)"/>
+  <!-- Grid lines -->
+  <g stroke="#9D4EDD" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="150" x2="1440" y2="150"/>
+    <line x1="0" y1="300" x2="1440" y2="300"/>
+    <line x1="0" y1="450" x2="1440" y2="450"/>
+    <line x1="0" y1="600" x2="1440" y2="600"/>
+    <line x1="0" y1="750" x2="1440" y2="750"/>
+    <line x1="240" y1="0" x2="240" y2="900"/>
+    <line x1="480" y1="0" x2="480" y2="900"/>
+    <line x1="720" y1="0" x2="720" y2="900"/>
+    <line x1="960" y1="0" x2="960" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+  </g>
+  <!-- Floating dots -->
+  <circle cx="200" cy="180" r="3" fill="#C77DFF" fill-opacity="0.4"/>
+  <circle cx="450" cy="320" r="2" fill="#9D4EDD" fill-opacity="0.5"/>
+  <circle cx="900" cy="150" r="4" fill="#C77DFF" fill-opacity="0.3"/>
+  <circle cx="1100" cy="400" r="2" fill="#7B2FBE" fill-opacity="0.6"/>
+  <circle cx="650" cy="700" r="3" fill="#C77DFF" fill-opacity="0.3"/>
+  <circle cx="1300" cy="250" r="2" fill="#9D4EDD" fill-opacity="0.4"/>
+</svg>
